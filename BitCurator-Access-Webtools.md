@@ -17,7 +17,7 @@ Note! The must up-to-date instructions can be found in the README.md on the bitc
 
 Read on for a brief overview of running the application in a Vagrant box:
 
-The bitcurator-access-webtools application needs VirtualBox and Vagrant in order to run. You can download the current version of VirtualBox for you operating system [//virtualbox.org here] and the current version of Vagrant [//vagrantup.com here]. Once you have these two tools installed, you must download a "base" Vagrant virtual machine box corresponding to the environment you wish to run any software in. In the case of bitcurator-access-webtools, this is currently a 64-bit build of Ubuntu 14.04LTS. You can download this base box by issuing the following command in a t
+The bitcurator-access-webtools application needs VirtualBox and Vagrant in order to run. You can download the current version of VirtualBox for you operating system [here](https://virtualbox.org) and the current version of Vagrant [here](https://vagrantup.com). Once you have these two tools installed, you must download a "base" Vagrant virtual machine box corresponding to the environment you wish to run any software in. In the case of bitcurator-access-webtools, this is currently a 64-bit build of Ubuntu 14.04LTS. You can download this base box by issuing the following command in a t
 erminal:
 
     vagrant box add ubuntu/trusty64
@@ -43,7 +43,7 @@ within the bitcurator-access-webtools directory. If you need to recreate the VM 
 
     vagrant destroy
 
-Running the "vagrant up" command again from within the bitcurator-access-webtools directory will boot and reinstall the necessary software in a new virtual machine. To see some screenshots of the app in action, visit the [[BitCurator_Access_Webtools_Screenshots|BitCurator Access Webtools Screenshots]] page.
+Running the "vagrant up" command again from within the bitcurator-access-webtools directory will boot and reinstall the necessary software in a new virtual machine. To see some screenshots of the app in action, visit the [[BitCurator Access Webtools Screenshots|BitCurator Access Webtools Screenshots]] page.
 
 ## Dependencies
 
