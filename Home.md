@@ -7,13 +7,13 @@ BitCurator Access focused on four areas of interest related to accessing born-di
 * OS and executable virtualization for legacy disk images
 * Transforming and using digital forensics metadata in collecting environments
 
-## BitCurator Access Webtools
+## [[BitCurator Access Webtools|BitCurator Access Webtools]]
 
 The [bitcurator-access-webtools](https://github.com/bitcurator/bitcurator-access-webtools) project is a [Flask](https://flask.pocoo.org/) application that allows users to browse file systems in raw and forensically packaged disk images within a web browser. The application can parse raw and E01-packaged images containing FAT16, FAT32, NTFS, HFS+, and EXT 2/3/4 file systems, and allows users to navigate the file system contents, download individual files, and search the contents within a simple web interface.
 
 For more information on the design of the application, along with instructions on how to obtain and build the software, see the [[BitCurator Access Webtools|BitCurator Access Webtools]] page. Visit our [https://wiki.bitcurator.net/index.php?title=Screencast_Tutorials Screencast Tutorials] for walkthroughs of past releases.
 
-## BitCurator Access Redaction
+## [[BitCurator Access Redaction|BitCurator Access Redaction]]
 
 The [//github.com/bitcurator/bitcurator-access-redaction bitcurator-access-redaction] project builds on existing disk image redaction and [//github.com/simsong/dfxml/tree/master/python Digital Forensics XML tools] to provide collecting institutions with software to redact strings and byte sequences identified in disk images. The software also includes a Python API allowing institutions to develop powerful custom redaction facilities using cutting-edge tools including [//strozfriedberg.github.io/liblightgrep/ lightgrep].
 
