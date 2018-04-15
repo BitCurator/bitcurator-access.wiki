@@ -1,13 +1,13 @@
-BitCurator Access Webtools ([//github.com/bitcurator/bitcurator-access-webtools bitcurator-access-webtools]), is an open source toolset to enable access to disk images and the file systems they contain on the web. Software developed by the BitCurator Access team is licensed under the GNU General Public License Version 3. Software dependencies for bitcurator-access-webtools may be covered by other open source licenses and attribution terms.
+BitCurator Access Webtools [bitcurator-access-webtools](https://github.com/bitcurator/bitcurator-access-webtools), is an open source toolset to enable access to disk images and the file systems they contain on the web. Software developed by the BitCurator Access team is licensed under the GNU General Public License Version 3. Software dependencies for bitcurator-access-webtools may be covered by other open source licenses and attribution terms.
 
-If you can't find the information about bitcurator-access-webtools you need on this page, join and post questions to the [//groups.google.com/forum/?fromgroups#!forum/bitcurator-users BitCurator Users listserv].
+If you can't find the information about bitcurator-access-webtools you need on this page, join and post questions to the [BitCurator Users Group](https://groups.google.com/forum/?fromgroups#!forum/bitcurator-users).
 
 ## Overview
 
 The bitcurator-access-webtools software provides simple access to disk images over the web using open source technologies including The Sleuth Kit, PyTSK, and Flask. Simply point bitcurator-access-webtools at a local directory that contains raw (dd) or forensically-packaged disk images, 
 and it will create a web portal that allows you to browse the file systems, download files, and examine disk image metadata.
 
-[[File:bca-webtools-v4.png|left]]
+![BCA Webtools](https://github.com/BitCurator/bitcurator-access/blob/master/resources/bca-webtools-v4.png)
 
 ## Getting Started
 
