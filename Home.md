@@ -11,7 +11,7 @@ BitCurator Access focused on four areas of interest related to accessing born-di
 
 The [bitcurator-access-webtools](https://github.com/bitcurator/bitcurator-access-webtools) project is a [Flask](https://flask.pocoo.org/) application that allows users to browse file systems in raw and forensically packaged disk images within a web browser. The application can parse raw and E01-packaged images containing FAT16, FAT32, NTFS, HFS+, and EXT 2/3/4 file systems, and allows users to navigate the file system contents, download individual files, and search the contents within a simple web interface.
 
-For more information on the design of the application, along with instructions on how to obtain and build the software, see the [[BitCurator_Access_Webtools|BitCurator Access Webtools]] page. Visit our [https://wiki.bitcurator.net/index.php?title=Screencast_Tutorials Screencast Tutorials] for walkthroughs of past releases.
+For more information on the design of the application, along with instructions on how to obtain and build the software, see the [[BitCurator Access Webtools|BitCurator Access Webtools]] page. Visit our [https://wiki.bitcurator.net/index.php?title=Screencast_Tutorials Screencast Tutorials] for walkthroughs of past releases.
 
 ## BitCurator Access Redaction
 
