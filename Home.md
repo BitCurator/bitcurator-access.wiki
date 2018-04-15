@@ -15,13 +15,13 @@ For more information on the design of the application, along with instructions o
 
 ## [[BitCurator Access Redaction|BitCurator Access Redaction]]
 
-The [//github.com/bitcurator/bitcurator-access-redaction bitcurator-access-redaction] project builds on existing disk image redaction and [//github.com/simsong/dfxml/tree/master/python Digital Forensics XML tools] to provide collecting institutions with software to redact strings and byte sequences identified in disk images. The software also includes a Python API allowing institutions to develop powerful custom redaction facilities using cutting-edge tools including [//strozfriedberg.github.io/liblightgrep/ lightgrep].
+The [BitCurator Access Redaction](https://github.com/bitcurator/bitcurator-access-redaction) project builds on existing disk image redaction and [Digital Forensics XML tools](https://github.com/simsong/dfxml/tree/master/python) to provide collecting institutions with software to redact strings and byte sequences identified in disk images. The software also includes a Python API allowing institutions to develop powerful custom redaction facilities using cutting-edge tools including [lightgrep](http://strozfriedberg.github.io/liblightgrep/).
 
 ## Virtualized Access Environments
 
-Born-digital materials that contain executable content or bootable operating systems often require virtualized hardware support to remain accessible. Between 2014 and 2016, the BitCurator Access project explored a range of methods to provision virtual machines providing access to disk images extracted from legacy media, including the use of the [http://bw-fla.uni-freiburg.de/ bwFLA Emulation-as-a-Service] platform developed at the University of Freiburg.
+Born-digital materials that contain executable content or bootable operating systems often require virtualized hardware support to remain accessible. Between 2014 and 2016, the BitCurator Access project explored a range of methods to provision virtual machines providing access to disk images extracted from legacy media, including the use of the [bwFLA Emulation-as-a-Service](http://bw-fla.uni-freiburg.de/ bwFLA Emulation-as-a-Service) platform developed at the University of Freiburg.
 
-You can find a more detailed explanation of the intended use cases and related technologies in the paper [//www.researchgate.net/profile/Kam_Woods/publication/308208210_Functional_Access_to_Forensic_Disk_Images_in_a_Web_Service/links/57f9678008ae91deaa616af5/Functional-Access-to-Forensic-Disk-Images-in-a-Web-Service.pdf Functional Access to Forensic Disk Images in a Web Service] (also in the [http://ipres2015.web.unc.edu/ipres-2015-proceedings/ Proceedings of iPres 2015]).
+You can find a more detailed explanation of the intended use cases and related technologies in the paper [Functional Access to Forensic Disk Images in a Web Service](https://www.researchgate.net/profile/Kam_Woods/publication/308208210_Functional_Access_to_Forensic_Disk_Images_in_a_Web_Service/links/57f9678008ae91deaa616af5/Functional-Access-to-Forensic-Disk-Images-in-a-Web-Service.pdf)  (also in the [http://ipres2015.web.unc.edu/ipres-2015-proceedings/ Proceedings of iPres 2015]).
 
 ## Licenses
 
