@@ -21,7 +21,7 @@ The [BitCurator Access Redaction](https://github.com/bitcurator/bitcurator-acces
 
 Born-digital materials that contain executable content or bootable operating systems often require virtualized hardware support to remain accessible. Between 2014 and 2016, the BitCurator Access project explored a range of methods to provision virtual machines providing access to disk images extracted from legacy media, including the use of the [bwFLA Emulation-as-a-Service](http://bw-fla.uni-freiburg.de/) platform developed at the University of Freiburg.
 
-You can find a more detailed explanation of the intended use cases and related technologies in the paper [Functional Access to Forensic Disk Images in a Web Service](https://www.researchgate.net/profile/Kam_Woods/publication/308208210_Functional_Access_to_Forensic_Disk_Images_in_a_Web_Service/links/57f9678008ae91deaa616af5/Functional-Access-to-Forensic-Disk-Images-in-a-Web-Service.pdf)  (also in the [http://ipres2015.web.unc.edu/ipres-2015-proceedings/ Proceedings of iPres 2015]).
+You can find a more detailed explanation of the intended use cases and related technologies in the paper [Functional Access to Forensic Disk Images in a Web Service](https://www.researchgate.net/profile/Kam_Woods/publication/308208210_Functional_Access_to_Forensic_Disk_Images_in_a_Web_Service/links/57f9678008ae91deaa616af5/Functional-Access-to-Forensic-Disk-Images-in-a-Web-Service.pdf)  (also in the [Proceedings of iPres 2015](http://ipres2015.web.unc.edu/ipres-2015-proceedings/)).
 
 ## Licenses
 
